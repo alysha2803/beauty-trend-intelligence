@@ -1,0 +1,106 @@
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* L'Oréal AI Platform - Premium Black & White Design System */
+
+@layer base {
+  :root {
+    /* Soft pastel palette for L'Oréal platform */
+    --background: 0 0% 98%;
+    --foreground: 220 15% 25%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 25%;
+    --card-border: 220 20% 88%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 25%;
+
+    /* Primary: Soft purple for L'Oréal branding */
+    --primary: 270 50% 40%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: Light lavender */
+    --secondary: 270 25% 95%;
+    --secondary-foreground: 270 50% 40%;
+
+    /* Muted: Soft grays */
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 15% 55%;
+
+    /* Accent: Soft pink accent */
+    --accent: 340 30% 92%;
+    --accent-foreground: 340 50% 40%;
+
+    /* Pastel data visualization colors */
+    --chart-purple: 270 70% 75%;
+    --chart-pink: 340 70% 80%;
+    --chart-yellow: 45 80% 80%;
+    --chart-green: 140 60% 75%;
+    --chart-blue: 220 70% 80%;
+    --chart-orange: 25 80% 78%;
+
+    /* Status colors in pastels */
+    --success: 140 60% 65%;
+    --success-foreground: 0 0% 100%;
+    
+    --warning: 45 80% 70%;
+    --warning-foreground: 45 80% 25%;
+    
+    --destructive: 0 65% 75%;
+    --destructive-foreground: 0 65% 25%;
+
+    /* UI Elements */
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 270 50% 40%;
+
+    /* Soft shadows */
+    --shadow-card: 0px 2px 8px rgba(139, 69, 219, 0.08);
+    --shadow-elevated: 0px 4px 16px rgba(139, 69, 219, 0.12);
+    --shadow-premium: 0px 8px 32px rgba(139, 69, 219, 0.16);
+
+    /* Spacing system */
+    --radius: 12px;
+  }
+
+  .dark {
+    /* Pastel theme consistent with light mode */
+    --background: 220 15% 95%;
+    --foreground: 220 15% 25%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 25%;
+    --card-border: 220 20% 88%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 25%;
+    --primary: 270 50% 40%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 270 25% 95%;
+    --secondary-foreground: 270 50% 40%;
+    --muted: 220 15% 95%;
+    --muted-foreground: 220 15% 55%;
+    --accent: 340 30% 92%;
+    --accent-foreground: 340 50% 40%;
+    --destructive: 0 65% 75%;
+    --destructive-foreground: 0 65% 25%;
+    --border: 220 20% 88%;
+    --input: 220 20% 88%;
+    --ring: 270 50% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

@@ -1,0 +1,334 @@
+{
+  "visual_assets_mapping": {
+    "slide_1": {
+      "title": "AI-Powered Beauty Trend Intelligence for L'Oréal",
+      "visual_elements": [
+        {
+          "type": "hero_image",
+          "description": "Beauty trend collage with L'Oréal branding",
+          "source": "custom_design",
+          "placement": "background"
+        },
+        {
+          "type": "logo",
+          "description": "L'Oréal logo integration",
+          "source": "brand_assets",
+          "placement": "header"
+        }
+      ]
+    },
+    "slide_2": {
+      "title": "Meet the Innovation Team",
+      "visual_elements": [
+        {
+          "type": "team_photos",
+          "description": "Professional headshots or avatars",
+          "source": "team_assets",
+          "placement": "center_grid"
+        },
+        {
+          "type": "expertise_icons",
+          "description": "AI, beauty, data science icons",
+          "source": "icon_library",
+          "placement": "below_photos"
+        }
+      ]
+    },
+    "slide_3": {
+      "title": "The Beauty Industry's Trend Timing Problem",
+      "visual_elements": [
+        {
+          "type": "statistics_infographic",
+          "description": "$500B industry statistics and loss metrics",
+          "source": "custom_design",
+          "placement": "center"
+        },
+        {
+          "type": "timeline_chart",
+          "description": "Missed opportunity timeline",
+          "source": "data_visualization",
+          "placement": "bottom"
+        }
+      ]
+    },
+    "slide_4": {
+      "title": "From Reactive to Predictive Beauty Marketing",
+      "visual_elements": [
+        {
+          "type": "before_after_comparison",
+          "description": "Manual vs AI-powered approach",
+          "source": "custom_design",
+          "placement": "split_screen"
+        },
+        {
+          "type": "transformation_arrow",
+          "description": "Reactive → Proactive → Predictive",
+          "source": "diagram",
+          "placement": "center"
+        }
+      ]
+    },
+    "slide_5": {
+      "title": "Introducing TrendScope AI: Beauty's Crystal Ball",
+      "visual_elements": [
+        {
+          "type": "system_overview",
+          "description": "AI system architecture preview",
+          "source": "technical_diagram",
+          "placement": "center"
+        },
+        {
+          "type": "metrics_preview",
+          "description": "Key performance indicators",
+          "source": "dashboard_screenshot",
+          "placement": "sidebar"
+        }
+      ]
+    },
+    "slide_6": {
+      "title": "Multi-Modal AI Pipeline: From Content to Intelligence",
+      "visual_elements": [
+        {
+          "type": "pipeline_diagram",
+          "description": "Complete data pipeline architecture",
+          "source": "artifacts/visuals/01_data_pipeline.png",
+          "placement": "full_slide",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/01_data_pipeline.png"
+        }
+      ]
+    },
+    "slide_7": {
+      "title": "Live Demo: AI in Action",
+      "visual_elements": [
+        {
+          "type": "live_dashboard",
+          "description": "Real-time screen sharing of dashboard",
+          "source": "http://localhost:8080",
+          "placement": "full_screen"
+        },
+        {
+          "type": "backup_screenshot",
+          "description": "Dashboard screenshot for technical issues",
+          "source": "artifacts/visuals/trend_analysis_skincare.png",
+          "placement": "fallback",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/trend_analysis_skincare.png"
+        }
+      ]
+    },
+    "slide_8": {
+      "title": "Predicting Trend Decay: The 'Too Late' Alert System",
+      "visual_elements": [
+        {
+          "type": "trend_lifecycle_chart",
+          "description": "Prophet forecasting with decay prediction",
+          "source": "artifacts/visuals/02_trend_decay_demo.png",
+          "placement": "center",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/02_trend_decay_demo.png"
+        },
+        {
+          "type": "accuracy_metrics",
+          "description": "Performance statistics overlay",
+          "source": "data_overlay",
+          "placement": "corner"
+        }
+      ]
+    },
+    "slide_9": {
+      "title": "Beyond Text: Multi-Modal AI Analysis",
+      "visual_elements": [
+        {
+          "type": "multimodal_diagram",
+          "description": "Audio, text, visual data sources",
+          "source": "technical_diagram",
+          "placement": "center"
+        },
+        {
+          "type": "audio_waveform",
+          "description": "Sample audio processing visualization",
+          "source": "audio_analysis",
+          "placement": "sidebar"
+        }
+      ]
+    },
+    "slide_10": {
+      "title": "AI-Powered Product-Trend Alignment",
+      "visual_elements": [
+        {
+          "type": "product_showcase",
+          "description": "L'Oréal products with matching scores",
+          "source": "product_database",
+          "placement": "grid"
+        },
+        {
+          "type": "matching_algorithm",
+          "description": "TF-IDF similarity visualization",
+          "source": "algorithm_diagram",
+          "placement": "bottom"
+        }
+      ]
+    },
+    "slide_11": {
+      "title": "Know Your Audience: AI-Driven Demographic Insights",
+      "visual_elements": [
+        {
+          "type": "demographics_pie_chart",
+          "description": "Audience breakdown by generation",
+          "source": "artifacts/visuals/03_demographics_pie.png",
+          "placement": "center_left",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/03_demographics_pie.png"
+        },
+        {
+          "type": "segment_distribution",
+          "description": "Detailed demographic analysis",
+          "source": "artifacts/visuals/segment_distributions.png",
+          "placement": "center_right",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/segment_distributions.png"
+        }
+      ]
+    },
+    "slide_12": {
+      "title": "Measurable Business Value: 4-10x ROI Potential",
+      "visual_elements": [
+        {
+          "type": "roi_calculation",
+          "description": "Investment vs return analysis",
+          "source": "financial_chart",
+          "placement": "center"
+        },
+        {
+          "type": "competitive_advantage",
+          "description": "Timeline showing lead time benefits",
+          "source": "timeline_chart",
+          "placement": "bottom"
+        }
+      ]
+    },
+    "slide_13": {
+      "title": "Production-Ready AI with Enterprise Scalability",
+      "visual_elements": [
+        {
+          "type": "performance_metrics",
+          "description": "System performance dashboard",
+          "source": "metrics_dashboard",
+          "placement": "center"
+        },
+        {
+          "type": "correlation_heatmap",
+          "description": "Technical performance analysis",
+          "source": "artifacts/visuals/correlation_heatmap.png",
+          "placement": "sidebar",
+          "file_path": "/Users/varsha.selvakumar/Desktop/loreal_hackathon/artifacts/visuals/correlation_heatmap.png"
+        }
+      ]
+    },
+    "slide_14": {
+      "title": "Beyond Trends: The Future of Beauty Intelligence",
+      "visual_elements": [
+        {
+          "type": "roadmap_timeline",
+          "description": "Future development phases",
+          "source": "timeline_diagram",
+          "placement": "center"
+        },
+        {
+          "type": "capability_icons",
+          "description": "Future AI capabilities",
+          "source": "icon_grid",
+          "placement": "bottom"
+        }
+      ]
+    },
+    "slide_15": {
+      "title": "Partner with Us: Accelerate L'Oréal's AI Transformation",
+      "visual_elements": [
+        {
+          "type": "partnership_diagram",
+          "description": "Collaboration opportunity visualization",
+          "source": "partnership_graphic",
+          "placement": "center"
+        },
+        {
+          "type": "contact_information",
+          "description": "Next steps and contact details",
+          "source": "text_overlay",
+          "placement": "bottom"
+        }
+      ]
+    }
+  },
+  "visual_asset_inventory": {
+    "generated_files": [
+      {
+        "filename": "01_data_pipeline.png",
+        "path": "artifacts/visuals/01_data_pipeline.png",
+        "description": "Data pipeline architecture diagram",
+        "slides_used": [6],
+        "dimensions": "1400x800px",
+        "format": "PNG",
+        "dpi": 300
+      },
+      {
+        "filename": "02_trend_decay_demo.png",
+        "path": "artifacts/visuals/02_trend_decay_demo.png",
+        "description": "Trend lifecycle prediction with Prophet",
+        "slides_used": [8],
+        "dimensions": "1200x600px",
+        "format": "PNG",
+        "dpi": 300
+      },
+      {
+        "filename": "03_demographics_pie.png",
+        "path": "artifacts/visuals/03_demographics_pie.png",
+        "description": "Demographic breakdown pie chart",
+        "slides_used": [11],
+        "dimensions": "800x800px",
+        "format": "PNG",
+        "dpi": 300
+      }
+    ],
+    "existing_files": [
+      {
+        "filename": "trend_analysis_skincare.png",
+        "path": "artifacts/visuals/trend_analysis_skincare.png",
+        "description": "Prophet forecasting results for skincare trend",
+        "slides_used": [7],
+        "source": "visualizations/advanced_forecasting/"
+      },
+      {
+        "filename": "correlation_heatmap.png",
+        "path": "artifacts/visuals/correlation_heatmap.png",
+        "description": "Feature correlation analysis",
+        "slides_used": [13],
+        "source": "visualizations/eda/"
+      },
+      {
+        "filename": "segment_distributions.png",
+        "path": "artifacts/visuals/segment_distributions.png",
+        "description": "Demographic segment analysis",
+        "slides_used": [11],
+        "source": "visualizations/"
+      }
+    ]
+  },
+  "presentation_guidelines": {
+    "design_theme": {
+      "primary_colors": ["#FF6B6B", "#4ECDC4", "#45B7D1"],
+      "secondary_colors": ["#96CEB4", "#FFEAA7", "#DDA0DD"],
+      "background": "Clean white with subtle gradients",
+      "typography": "Modern sans-serif (Helvetica/Arial)",
+      "brand_alignment": "L'Oréal corporate colors where appropriate"
+    },
+    "visual_consistency": {
+      "chart_style": "Clean, professional with consistent color scheme",
+      "icon_style": "Minimalist line icons with consistent stroke width",
+      "image_treatment": "High contrast, professional photography style",
+      "layout_grid": "Consistent margins and alignment across slides"
+    },
+    "technical_requirements": {
+      "resolution": "1920x1080 (16:9 aspect ratio)",
+      "file_formats": ["PNG for images", "SVG for diagrams", "Live demo for interactive"],
+      "backup_strategy": "Static screenshots for all live demo elements",
+      "presentation_software": "PowerPoint/Keynote compatible"
+    }
+  }
+}

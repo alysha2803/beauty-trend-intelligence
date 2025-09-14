@@ -1,0 +1,322 @@
+{
+  "LOR001": {
+    "name": "Revitalift Anti-Aging Day Cream",
+    "keywords": [
+      "retinol",
+      "gen x",
+      "millennial",
+      "wrinkles",
+      "smoothing",
+      "centella asiatica",
+      "hyaluronic acid",
+      "mature skin",
+      "anti-aging",
+      "hydrating",
+      "skincare",
+      "pro-retinol",
+      "routine",
+      "firming"
+    ],
+    "category": "skincare",
+    "description": "Advanced anti-aging day cream with Pro-Retinol and Centella Asiatica for firmer, smoother skin"
+  },
+  "LOR002": {
+    "name": "Hydra Genius Daily Liquid Care",
+    "keywords": [
+      "gen z",
+      "non-greasy",
+      "millennial",
+      "glowing skin",
+      "glass skin",
+      "long-lasting",
+      "hydration",
+      "hyaluronic acid",
+      "aloe water",
+      "dewy",
+      "skincare routine",
+      "lightweight",
+      "hydrating",
+      "moisturizer",
+      "skincare"
+    ],
+    "category": "skincare",
+    "description": "Lightweight liquid moisturizer with Hyaluronic Acid and Aloe Water for 72-hour hydration"
+  },
+  "LOR003": {
+    "name": "Pure-Clay Detox Mask",
+    "keywords": [
+      "oil-control",
+      "detox",
+      "self-care",
+      "detoxifying",
+      "red algae",
+      "spa",
+      "pore-minimizing",
+      "purifying",
+      "kaolin clay",
+      "mask",
+      "gen z",
+      "millennial",
+      "skincare",
+      "face mask",
+      "pores",
+      "charcoal"
+    ],
+    "category": "skincare",
+    "description": "Purifying clay mask with Charcoal to detoxify and minimize pores"
+  },
+  "LOR004": {
+    "name": "Vitamin C Brightening Serum",
+    "keywords": [
+      "serum",
+      "antioxidant",
+      "gen z",
+      "millennial",
+      "salicylic acid",
+      "niacinamide",
+      "brightening",
+      "vitamin c",
+      "glow",
+      "morning routine",
+      "skincare",
+      "even tone"
+    ],
+    "category": "skincare",
+    "description": "Potent Vitamin C serum for brightening and evening skin tone"
+  },
+  "LOR005": {
+    "name": "True Match Foundation",
+    "keywords": [
+      "vitamin e",
+      "gen z",
+      "millennial",
+      "inclusive",
+      "gen x",
+      "coverage",
+      "perfect match",
+      "buildable coverage",
+      "foundation",
+      "inclusive beauty",
+      "spf 17",
+      "shade match",
+      "makeup",
+      "natural",
+      "natural finish"
+    ],
+    "category": "makeup",
+    "description": "Perfect match foundation with 45 shades for all skin tones"
+  },
+  "LOR006": {
+    "name": "Voluminous Lash Paradise Mascara",
+    "keywords": [
+      "lashes",
+      "gen z",
+      "millennial",
+      "rose hip oil",
+      "volume",
+      "mascara",
+      "castor oil",
+      "eyes",
+      "volumizing",
+      "intense black",
+      "dramatic",
+      "makeup",
+      "lengthening",
+      "no clumping"
+    ],
+    "category": "makeup",
+    "description": "Volumizing mascara for fuller, longer lashes with intense black formula"
+  },
+  "LOR007": {
+    "name": "Colour Riche Lipstick",
+    "keywords": [
+      "color",
+      "bold",
+      "vitamin e",
+      "lips",
+      "millennial",
+      "moisturizing",
+      "gen x",
+      "omega 3",
+      "luxury",
+      "lipstick",
+      "long-wearing",
+      "makeup",
+      "rich color",
+      "comfortable"
+    ],
+    "category": "makeup",
+    "description": "Luxurious lipstick with rich color and moisturizing formula"
+  },
+  "LOR008": {
+    "name": "Infallible Pro-Glow Foundation",
+    "keywords": [
+      "pro-glow complex",
+      "24-hour wear",
+      "gen z",
+      "millennial",
+      "glowing skin",
+      "dewy",
+      "foundation",
+      "luminous",
+      "glow",
+      "makeup",
+      "luminous finish",
+      "natural glow",
+      "buildable",
+      "natural"
+    ],
+    "category": "makeup",
+    "description": "Luminous foundation for a natural glow that lasts up to 24 hours"
+  },
+  "LOR009": {
+    "name": "Elvive Total Repair 5 Shampoo",
+    "keywords": [
+      "hair care",
+      "gen x",
+      "millennial",
+      "damaged hair",
+      "smoothing",
+      "shampoo",
+      "repair",
+      "strengthening",
+      "healthy hair",
+      "ceramide",
+      "damage protection",
+      "keratin",
+      "repairing",
+      "pro-keratin"
+    ],
+    "category": "hair care",
+    "description": "Repairing shampoo for damaged hair with Pro-Keratin and Ceramide"
+  },
+  "LOR010": {
+    "name": "Colorista Hair Makeup",
+    "keywords": [
+      "hair care",
+      "bold",
+      "creative",
+      "bold color",
+      "color",
+      "gen z",
+      "fun",
+      "hair color",
+      "temporary",
+      "experiment",
+      "temporary color pigments",
+      "washable"
+    ],
+    "category": "hair care",
+    "description": "Temporary hair color for bold, creative looks that wash out"
+  },
+  "LOR011": {
+    "name": "Dream Lengths Shampoo",
+    "keywords": [
+      "hair care",
+      "gen z",
+      "millennial",
+      "growth support",
+      "length",
+      "shampoo",
+      "strong hair",
+      "strengthening",
+      "nourishing",
+      "healthy hair",
+      "long hair",
+      "vitamin b3",
+      "vitamin b5",
+      "hair growth",
+      "lengthening",
+      "castor oil"
+    ],
+    "category": "hair care",
+    "description": "Lengthening shampoo with Castor Oil and Vitamins for long, strong hair"
+  },
+  "LOR012": {
+    "name": "Stylista Hair Styling Cream",
+    "keywords": [
+      "hair care",
+      "gen z",
+      "flexible polymers",
+      "non-sticky",
+      "effortless",
+      "millennial",
+      "natural movement",
+      "movement",
+      "versatile",
+      "flexible",
+      "flexible hold",
+      "styling",
+      "hair styling",
+      "natural"
+    ],
+    "category": "hair care",
+    "description": "Versatile styling cream for flexible hold and natural movement"
+  },
+  "LOR013": {
+    "name": "Men Expert Hydra Energetic Moisturizer",
+    "keywords": [
+      "energizing",
+      "grooming",
+      "men skincare",
+      "fresh",
+      "millennial men",
+      "masculine",
+      "vitamin c",
+      "guarana",
+      "hydrating",
+      "refreshing",
+      "moisturizer",
+      "menthol",
+      "gen x men",
+      "anti-fatigue",
+      "men"
+    ],
+    "category": "men",
+    "description": "Energizing moisturizer for men with Vitamin C and Guarana"
+  },
+  "LOR014": {
+    "name": "Age Perfect Golden Age Serum",
+    "keywords": [
+      "wisdom",
+      "mature skin care",
+      "senior beauty",
+      "aging gracefully",
+      "serum",
+      "gen x",
+      "baby boomer",
+      "comfort",
+      "radiance",
+      "mature skin",
+      "confidence",
+      "skincare",
+      "calcium b5",
+      "peony extract",
+      "firming"
+    ],
+    "category": "skincare",
+    "description": "Anti-aging serum specifically formulated for mature skin 60+"
+  },
+  "LOR015": {
+    "name": "Paradise Enchanted Eyeshadow Palette",
+    "keywords": [
+      "vitamin e",
+      "gen z",
+      "millennial",
+      "creative makeup",
+      "coconut oil",
+      "vibrant",
+      "tropical vibes",
+      "summer",
+      "tropical",
+      "long-wearing",
+      "colorful",
+      "blendable",
+      "vibrant colors",
+      "makeup",
+      "eyeshadow"
+    ],
+    "category": "makeup",
+    "description": "Vibrant eyeshadow palette with tropical-inspired shades"
+  }
+}

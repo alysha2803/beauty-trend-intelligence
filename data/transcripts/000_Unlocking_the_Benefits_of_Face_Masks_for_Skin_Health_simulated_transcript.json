@@ -1,0 +1,31 @@
+{
+  "audio_file": "data/audio/000_Unlocking_the_Benefits_of_Face_Masks_for_Skin_Health_simulated.wav",
+  "transcript": {
+    "text": "Hey beauties! In today's video, we're doing a complete skincare routine. I'll be using these new serums and moisturizers that have completely transformed my skin. Let's get started!",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "text": "Hey beauties! In today's video, we're doing a comp..."
+      },
+      {
+        "start": 5.0,
+        "end": 10.0,
+        "text": "lete skincare routine. I'll be using these new ser..."
+      },
+      {
+        "start": 10.0,
+        "end": 15.0,
+        "text": "ums and moisturizers that have completely transformed my skin. Let's get started!"
+      }
+    ],
+    "language": "en"
+  },
+  "keywords": [
+    "moisturizer",
+    "routine",
+    "serum",
+    "skincare"
+  ],
+  "created_at": "2025-09-12T14:28:19.601734"
+}

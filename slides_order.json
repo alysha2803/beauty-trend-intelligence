@@ -1,0 +1,170 @@
+{
+  "presentation_metadata": {
+    "title": "AI-Powered Beauty Trend Intelligence for L'Oréal",
+    "total_slides": 15,
+    "estimated_duration": "5-7 minutes",
+    "target_audience": "L'Oréal Hackathon Judges",
+    "presentation_date": "2025-09-12"
+  },
+  "slide_order": [
+    {
+      "slide_number": 1,
+      "title": "AI-Powered Beauty Trend Intelligence for L'Oréal",
+      "type": "title",
+      "duration": "30 seconds",
+      "key_message": "Professional introduction and brand alignment"
+    },
+    {
+      "slide_number": 2,
+      "title": "Meet the Innovation Team",
+      "type": "team_intro",
+      "duration": "30 seconds",
+      "key_message": "Establish credibility and expertise"
+    },
+    {
+      "slide_number": 3,
+      "title": "The Beauty Industry's Trend Timing Problem",
+      "type": "problem_statement",
+      "duration": "60 seconds",
+      "key_message": "$500B industry losing millions to poor trend timing"
+    },
+    {
+      "slide_number": 4,
+      "title": "From Reactive to Predictive Beauty Marketing",
+      "type": "vision",
+      "duration": "45 seconds",
+      "key_message": "Transformation from manual to AI-powered approach"
+    },
+    {
+      "slide_number": 5,
+      "title": "Introducing TrendScope AI: Beauty's Crystal Ball",
+      "type": "solution_overview",
+      "duration": "60 seconds",
+      "key_message": "AI solution with 3-6 month competitive advantage"
+    },
+    {
+      "slide_number": 6,
+      "title": "Multi-Modal AI Pipeline: From Content to Intelligence",
+      "type": "technical_architecture",
+      "duration": "45 seconds",
+      "key_message": "Sophisticated data pipeline and processing"
+    },
+    {
+      "slide_number": 7,
+      "title": "Live Demo: AI in Action",
+      "type": "live_demo",
+      "duration": "120 seconds",
+      "key_message": "Interactive demonstration of real-time capabilities"
+    },
+    {
+      "slide_number": 8,
+      "title": "Predicting Trend Decay: The 'Too Late' Alert System",
+      "type": "technical_deep_dive",
+      "duration": "60 seconds",
+      "key_message": "Prophet forecasting with business intelligence"
+    },
+    {
+      "slide_number": 9,
+      "title": "Beyond Text: Multi-Modal AI Analysis",
+      "type": "technical_capabilities",
+      "duration": "45 seconds",
+      "key_message": "Comprehensive audio, text, and demographic analysis"
+    },
+    {
+      "slide_number": 10,
+      "title": "AI-Powered Product-Trend Alignment",
+      "type": "product_integration",
+      "duration": "60 seconds",
+      "key_message": "L'Oréal product catalog integration and recommendations"
+    },
+    {
+      "slide_number": 11,
+      "title": "Know Your Audience: AI-Driven Demographic Insights",
+      "type": "market_intelligence",
+      "duration": "45 seconds",
+      "key_message": "Demographic segmentation and targeting intelligence"
+    },
+    {
+      "slide_number": 12,
+      "title": "Measurable Business Value: 4-10x ROI Potential",
+      "type": "business_impact",
+      "duration": "60 seconds",
+      "key_message": "Quantified ROI and competitive advantage"
+    },
+    {
+      "slide_number": 13,
+      "title": "Production-Ready AI with Enterprise Scalability",
+      "type": "technical_excellence",
+      "duration": "30 seconds",
+      "key_message": "Enterprise-grade performance and scalability"
+    },
+    {
+      "slide_number": 14,
+      "title": "Beyond Trends: The Future of Beauty Intelligence",
+      "type": "roadmap",
+      "duration": "45 seconds",
+      "key_message": "Future expansion and capability roadmap"
+    },
+    {
+      "slide_number": 15,
+      "title": "Partner with Us: Accelerate L'Oréal's AI Transformation",
+      "type": "call_to_action",
+      "duration": "60 seconds",
+      "key_message": "Investment ask and partnership opportunity"
+    }
+  ],
+  "presentation_sections": {
+    "opening": {
+      "slides": [1, 2, 3],
+      "duration": "2 minutes",
+      "objective": "Establish problem and credibility"
+    },
+    "solution": {
+      "slides": [4, 5, 6],
+      "duration": "2.5 minutes",
+      "objective": "Present AI solution and architecture"
+    },
+    "demonstration": {
+      "slides": [7, 8, 9],
+      "duration": "3.5 minutes",
+      "objective": "Live demo and technical capabilities"
+    },
+    "business_value": {
+      "slides": [10, 11, 12],
+      "duration": "2.5 minutes",
+      "objective": "Product integration and ROI"
+    },
+    "closing": {
+      "slides": [13, 14, 15],
+      "duration": "2.25 minutes",
+      "objective": "Technical excellence and partnership ask"
+    }
+  },
+  "key_transitions": [
+    {
+      "from_slide": 3,
+      "to_slide": 4,
+      "transition_message": "But what if we could predict trends before they peak?"
+    },
+    {
+      "from_slide": 6,
+      "to_slide": 7,
+      "transition_message": "Let me show you our AI system in action..."
+    },
+    {
+      "from_slide": 9,
+      "to_slide": 10,
+      "transition_message": "Now, how does this translate to L'Oréal products?"
+    },
+    {
+      "from_slide": 12,
+      "to_slide": 13,
+      "transition_message": "This isn't just a prototype - it's production-ready..."
+    },
+    {
+      "from_slide": 14,
+      "to_slide": 15,
+      "transition_message": "We're ready to partner with L'Oréal to make this vision reality."
+    }
+  ]
+}

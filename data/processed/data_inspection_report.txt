@@ -1,0 +1,106 @@
+L'ORÉAL TREND ANALYSIS - DATA INSPECTION REPORT
+==================================================
+
+Generated: 2025-09-12 13:07:28
+
+DATASET INFORMATION
+--------------------
+File Path: data/raw/main_dataset.csv
+Shape: 92,759 rows × 15 columns
+Memory Usage: 129.55 MB
+
+COLUMNS AND DATA TYPES
+-------------------------
+kind: object
+videoId: int64
+publishedAt: object
+channelId: int64
+title: object
+description: object
+tags: object
+defaultLanguage: object
+defaultAudioLanguage: object
+contentDuration: object
+viewCount: float64
+likeCount: float64
+favouriteCount: float64
+commentCount: float64
+topicCategories: object
+
+DATA QUALITY ANALYSIS
+----------------------
+Total Duplicate Rows: 0 (0.00%)
+
+Missing Values by Column:
+  kind: 0 (0.00%)
+  videoId: 0 (0.00%)
+  publishedAt: 0 (0.00%)
+  channelId: 0 (0.00%)
+  title: 0 (0.00%)
+  description: 57,522 (62.01%)
+  tags: 71,868 (77.48%)
+  defaultLanguage: 76,974 (82.98%)
+  defaultAudioLanguage: 62,803 (67.71%)
+  contentDuration: 1,267 (1.37%)
+  viewCount: 1,269 (1.37%)
+  likeCount: 6,129 (6.61%)
+  favouriteCount: 1,267 (1.37%)
+  commentCount: 2,465 (2.66%)
+  topicCategories: 1,531 (1.65%)
+
+NUMERIC COLUMN STATISTICS
+---------------------------
+videoId:
+  Mean: 46422.87
+  Median: 46417.00
+  Std Dev: 26802.95
+  Min: 1.00
+  Max: 92855.00
+  Zero Values: 0
+  Outliers (IQR): 0
+
+channelId:
+  Mean: 26676.49
+  Median: 26605.00
+  Std Dev: 15529.20
+  Min: 0.00
+  Max: 53680.00
+  Zero Values: 1
+  Outliers (IQR): 0
+
+viewCount:
+  Mean: 234961.51
+  Median: 906.00
+  Std Dev: 3121619.70
+  Min: 0.00
+  Max: 405748145.00
+  Zero Values: 1,357
+  Outliers (IQR): 16,005
+
+likeCount:
+  Mean: 7082.77
+  Median: 19.00
+  Std Dev: 81887.50
+  Min: 0.00
+  Max: 7162433.00
+  Zero Values: 7,529
+  Outliers (IQR): 15,259
+
+favouriteCount:
+  Mean: 0.00
+  Median: 0.00
+  Std Dev: 0.00
+  Min: 0.00
+  Max: 0.00
+  Zero Values: 91,492
+  Outliers (IQR): 0
+
+commentCount:
+  Mean: 65.76
+  Median: 0.00
+  Std Dev: 993.38
+  Min: 0.00
+  Max: 101405.00
+  Zero Values: 49,919
+  Outliers (IQR): 14,128
+

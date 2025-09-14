@@ -1,0 +1,73 @@
+{
+  "audio_file": "data/audio/005_body_lotion_fit_tuber_girls_body_lotion_body_lotion_for_dry_skin_shorts_body_lotion_simulated.wav",
+  "fingerprint": {
+    "mfcc_mean": [
+      -1131.370849609375,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mfcc_std": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mfcc_max": [
+      -1131.370849609375,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mfcc_min": [
+      -1131.370849609375,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "features": {
+    "duration": 1.0,
+    "sample_rate": 16000,
+    "rms_energy": 0.0,
+    "spectral_centroid": 0.0,
+    "zero_crossing_rate": 0.0
+  },
+  "created_at": "2025-09-12T14:28:21.326133"
+}

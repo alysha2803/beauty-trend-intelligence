@@ -1,0 +1,31 @@
+{
+  "audio_file": "data/audio/004_Full_Face_of_Merit_Beauty_featuring_new_Flush_Balm_Shades_merit_sephora_makeuptutorial_simulated.wav",
+  "transcript": {
+    "text": "What's up guys! Today we're trying out this viral makeup trend that's been all over TikTok. I'm using these gorgeous eyeshadow palettes and this amazing mascara that everyone's been talking about.",
+    "segments": [
+      {
+        "start": 0.0,
+        "end": 5.0,
+        "text": "What's up guys! Today we're trying out this viral ..."
+      },
+      {
+        "start": 5.0,
+        "end": 10.0,
+        "text": "makeup trend that's been all over TikTok. I'm usin..."
+      },
+      {
+        "start": 10.0,
+        "end": 15.0,
+        "text": "g these gorgeous eyeshadow palettes and this amazing mascara that everyone's been talking about."
+      }
+    ],
+    "language": "en"
+  },
+  "keywords": [
+    "mascara",
+    "eyeshadow",
+    "today",
+    "makeup"
+  ],
+  "created_at": "2025-09-12T14:28:19.602317"
+}
